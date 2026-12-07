@@ -1,0 +1,2 @@
+model,threshold,precision,recall,f1,roc_auc,pr_auc
+Gradient Boosting,0.9377,0.5962,0.4792,0.5314,0.9617,0.5383
